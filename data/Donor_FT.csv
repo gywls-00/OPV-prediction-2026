@@ -1,0 +1,17 @@
+D1,D1_S,D HOMO,D LUMO
+P3HT,c1(cc(sc1C)C)CCCCCC,-5.1,-3.2
+PCE-10,c1(c2c(c(c3c1sc(-c4c5c(c(C)s4)sc(c5F)C(OCC(CCCC)CC)=O)c3)-c6ccc(s6)CC(CCCC)CC)sc(c2)C)-c7ccc(s7)CC(CCCC)CC,-5.24,-3.66
+PM6,c1(c2c(c(c3c1cc(s3)-c4ccc(s4)-c5c6c(c(s5)-c7ccc(s7)C)C(c8c(C6=O)c(sc8CC(CCCC)CC)CC(CCCC)CC)=O)-c9cc(c(s9)CC(CCCC)CC)F)cc(s2)C)-c%10cc(c(s%10)CC(CCCC)CC)F,-5.56,-3.5
+PBDB-T,c1(c2c(c(c3c1cc(s3)-c4ccc(s4)-c5c6c(c(s5)-c7ccc(s7)C)C(c8c(C6=O)c(sc8CC(CCCC)CC)CC(CCCC)CC)=O)-c9ccc(s9)CC(CCCC)CC)cc(s2)C)-c%10ccc(s%10)CC(CCCC)CC,-5.33,-3.53
+anonymous1,Cc1cc(-c2c3cc(-c4cccs4)sc3c(-c3cc(C)c(C)s3)c3cc(-c4ccc(-c5ccc6c(c5F)N(C)C(=O)C6=C5c6cccc(F)c6N(C)C5=O)s4)sc32)sc1C,-5.64,-3.98
+anonymous2,C#Cc1cc(OC)c(C#Cc2scc3nc(-c4ccccc4)c(-c4ccccc4)nc32)cc1OC,-5.29,-3.36
+anonymous3,Cc1csc(-c2ccc(-c3cc(C)c(-c4cc5c(s4)c(-c4ccc(C)cc4)c4ccsc4c5-c4ccc(C)cc4)s3)c3nsnc32)c1,-5.35,-3.34
+anonymous4,CC1=CC(c2cc(C)c(-c3ccc(-c4sc(-c5nc(C)c(-c6cccs6)s5)nc4C)s3)s2)=S=C1,-5.2,-2.95
+anonymous5,CN1C(=O)C2=C(c3ccc(-c4ccc(C(F)(F)F)cc4)s3)N(C)C(=O)C2=C1c1ccc(-c2ccc(C(F)(F)F)cc2)s1,-5.24,-3.5
+anonymous6,Cc1nc(-c2nc(C)c(-c3ccc(C4=S=C5c6cc7c(cc6C(C)(C)C5=C4)-c4sccc4C7(C)C)s3)s2)sc1-c1cccs1,-5.26,-2.8
+anonymous7,Cc1ccc(C2(c3ccc(C)cc3)c3ccsc3-c3cc4c(cc32)-c2sc(-c3ccc(-c5ccc(-c6ccc(-c7ccc(-c8cccs8)s7)c7nsnc76)s5)s3)cc2C4(c2ccc(C)cc2)c2ccc(C)cc2)cc1,-5.46,-3.56
+anonymous8,COc1cccc(-c2nc3c(-c4cccs4)ccc(-c4ccc(-c5cc6c(s5)c(-c5ccc(C)s5)c5ccsc5c6-c5ccc(C)s5)s4)c3nc2-c2cccc(OC)c2)c1,-5.12,-3.45
+anonymous9,C=Cc1ccc2c3ccc(C=Cc4sc(-c5cc(C)cs5)cc4C)cc3n(-c3ccc(OC)cc3)c2c1,-5.49,-3.02
+anonymous10,C=Cc1ccc2c3ccc(C=Cc4ccc(-c5ccc(C6=C(C)C(C)=C(c7ccc(-c8cccs8)s7)S6(=O)=O)s5)s4)cc3n(-c3ccc(OC)cc3)c2c1,-5.5,-3.5
+anonymous11,CC1(C)c2ccsc2-c2cc3c(cc21)-c1sc(-c2ccc(-c4nc5sc(-c6cccs6)nc5s4)s2)cc1C3(C)C,-5.21,-2.94
+anonymous12,C=Cc1ccc2c3ccc(C=Cc4sc(-c5ccc(-c6ccc(-c7cc(C)cs7)s6)s5)cc4C)cc3n(-c3ccc(OC)cc3)c2c1,-5.4,-2.96
